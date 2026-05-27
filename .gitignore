@@ -218,3 +218,5 @@ __marimo__/
 .streamlit/secrets.toml
 ML_Projects/Credit_Card_Fraud_Detection_Project/Dataset/creditcard.csv
 ML_Projects/Credit_Card_Fraud_Detection_Project/archive (9).zip
+Analyst_Projects/Spotify/tracks.csv
+Analyst_Projects/Spotify/artists.csv
